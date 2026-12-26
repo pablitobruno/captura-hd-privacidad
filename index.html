@@ -32,7 +32,7 @@
 
   <h2>Qué guarda en tu equipo</h2>
   <ul>
-    <li><strong>Las tres últimas capturas</strong>, con la imagen o el PDF, el título, la dirección, la fecha y datos técnicos como el tamaño. Sirven para volver a abrirlas, copiarlas o guardarlas desde el menú. Al hacer una nueva se borra la más antigua.</li>
+    <li><strong>Las tres últimas capturas</strong>, con la imagen o el PDF, el título, la dirección, la fecha y datos técnicos como el tamaño. Sirven para volver a abrirlas, copiarlas o guardarlas desde el menú. El historial está activado por defecto y se conserva al cerrar Chrome. Al guardar una cuarta captura se borra la más antigua del historial.</li>
     <li><strong>Los archivos que guardás</strong> en Descargas o en la carpeta que elijas, y la imagen en el portapapeles, salvo que desactives «Copiar» (viene activado).</li>
     <li><strong>Tus ajustes</strong>, la carpeta que elegiste y la fecha en que aceptaste el aviso inicial.</li>
     <li><strong>Un registro técnico</strong> de la última captura de un panel o de un elemento recorrido por tramos: fecha, tiempos, medidas y, si falló, el mensaje de error. No incluye el contenido, el título ni la dirección de la página.</li>
@@ -40,6 +40,8 @@
   </ul>
   <p>Captura HD cifra las tres últimas capturas, sus títulos, direcciones, nombres de archivo y demás metadatos, así como las partes temporales, con AES-GCM de 256 bits. La clave se guarda en el mismo perfil de Chrome. Quien use ese perfil puede abrir las capturas desde el menú. Este cifrado no cubre los archivos exportados, el portapapeles, los ajustes ni los registros técnicos.</p>
 
+  <p>Podés desactivar el historial en <strong>Opciones → Historial local</strong>. Las capturas nuevas no se agregan al historial. Para abrirlas desde una notificación o vista previa, la extensión puede conservar temporalmente en memoria hasta tres resultados durante un máximo de cinco minutos. Las vistas ya abiertas permanecen disponibles hasta que las cierres. Los registros anteriores se conservan hasta que los borres o vuelvas a activar el historial y se reemplacen.</p>
+  <p>Si elegís una carpeta sincronizada o usás un portapapeles compartido, esos servicios pueden copiar tus archivos por su cuenta. Captura HD no realiza esa sincronización.</p>
   <h2>Qué no hace</h2>
   <ul>
     <li>No envía capturas, direcciones ni ningún otro dato a servidores.</li>
@@ -52,6 +54,7 @@
 
   <h2>Cómo borrar los datos</h2>
   <ul>
+    <li>En <strong>Opciones → Historial local</strong>, elegí <strong>Borrar todo el historial</strong> y confirmá.</li>
     <li>En el menú de la extensión, abrí <strong>Últimas capturas</strong> y elegí <strong>Borrar todas</strong>, o borrá una sola.</li>
     <li>Al desinstalar la extensión, Chrome elimina todo lo que ella guardó en tu perfil.</li>
     <li>Los archivos que guardaste en tus carpetas no se tocan: borralos vos cuando quieras.</li>
